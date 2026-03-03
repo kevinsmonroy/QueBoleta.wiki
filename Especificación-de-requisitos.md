@@ -22,12 +22,12 @@ El sistema permite un flujo completo desde la creación del evento hasta la cons
 ## 3. Requisitos Funcionales
 | ID | Nombre | Descripción |
 |---|---|---|
-| **RF-01** | Crear evento | [cite_start]Registrar nombre, fecha, hora, lugar y distribución de boletas por zona (A, B, C). |
-| **RF-02** | Lista de eventos | [cite_start]Visualizar eventos con disponibilidad de boletas por localidad. |
-| **RF-03** | Reservar boletas | [cite_start]Registro de compra (máx. 10 boletas) asociado a la cédula y método de pago. |
-| **RF-04** | Mantener reservas | [cite_start]Bloqueo de boletas por un tiempo configurable (default 24h). |
-| **RF-05** | Reportar pago | [cite_start]Validación del valor pagado contra el total reservado para confirmar la venta. |
-| **RF-06** | Estado de compras | [cite_start]Consulta detallada de eventos, ubicaciones y estados por cédula. |
+| **RF-01** | Crear evento | Registrar nombre, fecha, hora, lugar y distribución de boletas por zona (A, B, C). |
+| **RF-02** | Lista de eventos | Visualizar eventos con disponibilidad de boletas por localidad. |
+| **RF-03** | Reservar boletas | Registro de compra (máx. 10 boletas) asociado a la cédula y método de pago. |
+| **RF-04** | Mantener reservas | Bloqueo de boletas por un tiempo configurable (default 24h). |
+| **RF-05** | Reportar pago | Validación del valor pagado contra el total reservado para confirmar la venta. |
+| **RF-06** | Estado de compras | Consulta detallada de eventos, ubicaciones y estados por cédula. |
 
 ## 4. Restricciones y Reglas de Negocio
 * **Capacidad Máxima**: Los eventos no pueden superar las 10,000 boletas en total.
