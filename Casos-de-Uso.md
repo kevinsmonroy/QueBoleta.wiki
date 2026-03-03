@@ -2,7 +2,7 @@
 
 Esta página centraliza la documentación técnica de los flujos de interacción del sistema, vinculando cada proceso con su requerimiento funcional correspondiente.
 
-## 📌 Listado de Fichas Técnicas
+## Listado de Fichas Técnicas
 
 | ID | Caso de Uso (Enlace a Ficha) | Requerimiento Base | Descripción Breve |
 | :--- | :--- | :--- | :--- |
@@ -14,7 +14,7 @@ Esta página centraliza la documentación técnica de los flujos de interacción
 
 ---
 
-### 🛠️ Notas de Implementación
+### Notas de Implementación
 * **Estándar:** Todos los casos de uso siguen el modelo de arquitectura en capas (Presentación -> Negocio -> Datos).
 * **Persistencia:** Las consultas y registros se realizan sobre la base de datos local **SQLite**.
 * **Seguridad:** Se aplican validaciones de negocio antes de confirmar cualquier cambio en el estado de las boletas.
