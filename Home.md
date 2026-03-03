@@ -1,8 +1,8 @@
-# 🎫 Proyecto QueBoleta! - Gestión de Eventos Locales
+# Proyecto QueBoleta! - Gestión de Eventos Locales
 
 Bienvenido a la documentación oficial de **QueBoleta!**, una aplicación standalone diseñada para la administración eficiente de boletería en puntos de venta locales.
 
-## 👥 Integrantes y Roles
+## Integrantes y Roles
 
 | Nombre | Correo | Rol |
 | :--- | :--- | :--- |
