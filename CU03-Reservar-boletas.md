@@ -1,5 +1,3 @@
-# CU03 Reservar boletas
-
 ## Identificación
 | Campo | Información |
 | :--- | :--- |
