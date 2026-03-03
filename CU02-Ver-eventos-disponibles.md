@@ -1,5 +1,3 @@
-# CU02 Ver eventos disponibles
-
 ## Identificación
 | Campo | Información |
 | :--- | :--- |
