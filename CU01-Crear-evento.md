@@ -1,5 +1,3 @@
-# CU01 Crear evento
-
 ## Identificación
 | Campo | Información |
 | :--- | :--- |
