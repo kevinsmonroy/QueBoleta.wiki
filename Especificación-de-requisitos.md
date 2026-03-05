@@ -1,6 +1,6 @@
 # Sistema de Gestión de Eventos: QueBoleta!
 
-## 📌 Índice
+## Índice
 1. [Introducción](#introducción)
 2. [Visión General](#visión-general)
 3. [Requisitos Funcionales](#requisitos-funcionales)
