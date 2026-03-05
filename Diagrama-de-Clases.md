@@ -5,7 +5,8 @@ El sistema **QueBoleta!** sigue una arquitectura de tres capas para separar la l
 ## Diagrama de Clases
 A continuación se presenta el diseño de clases que estructura los DTOs, Gestores y Utilidades del sistema.
 
-![Diagrama de Clases](../blob/main/docs/diagrama_clases.png?raw=true)
+![Diagrama de Clases](https://github.com/kevinsmonroy/QueBoleta/blob/develop/docs/diagrama_clases.png)
+
 
 ## Descripción de Componentes
 * **DTO (Data Transfer Objects)**: Contiene las entidades base como Evento, Usuario y ZonaEvento.
