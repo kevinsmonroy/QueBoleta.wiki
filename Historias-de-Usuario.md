@@ -11,4 +11,4 @@
 | **[HU007](HU007)** | Consultar por ID | M | 3 | @David |
 | **[HU008](HU008)** | Pagar Reserva | L | 1 | @Kevin |
 | **[HU009](HU009)** | Persistencia .dat | M | 1 | @Kevin |
-| **[HU0010](HU0010)** | Registro Fecha/Hora | XS | 4 | @Kevin |
+| **[HU010](HU010)** | Registro Fecha/Hora | XS | 4 | @Kevin |
