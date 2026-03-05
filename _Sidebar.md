@@ -2,7 +2,7 @@
 ---
 * [Inicio / Dashboard](Home)
 * [Matriz de Requerimientos](Requerimientos)
-* [Matriz de Requerimientos](Diagrama de Clases)
+* [Diagrama de Clases](Diagrama-de-Clases)
 ---
 #### **Versión Actual: Historias de Usuario (HU)**
 * [HU001 - Registrar Evento](HU001)
