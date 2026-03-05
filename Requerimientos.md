@@ -1,4 +1,4 @@
-#Matriz de Requerimientos Funcionales
+# Matriz de Requerimientos Funcionales
 
 Esta tabla consolida los requisitos del sistema, vinculando la funcionalidad con el rol responsable y el usuario final que se beneficia.
 
