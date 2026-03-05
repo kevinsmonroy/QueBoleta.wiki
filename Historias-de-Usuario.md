@@ -2,7 +2,7 @@
 
 | Identificador | Nombre | PU | Prioridad | Responsable |
 | :--- | :--- | :---: | :---: | :--- |
-| **HU001** | Registrar Evento | S | 1 | @David |
+| **[HU001](HU001)** | Registrar Evento | S | 1 | @David |
 | **HU002** | Configurar Zonas A-B-C | XS | 1 | @Kevin |
 | **HU003** | Gestionar Aforo | S | 2 | @Kevin |
 | **HU004** | Consultar Cartelera | S | 3 | @David |
