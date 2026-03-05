@@ -16,9 +16,3 @@ Esta tabla consolida los requisitos del sistema, vinculando la funcionalidad con
 | **RF010** | El sistema debe registrar automáticamente la fecha y hora de creación de cada reserva. | Usuario | @VinniKam |
 
 ---
-
-### Notas de la Matriz:
-* **Código:** Referencia única del requerimiento funcional.
-* **Descripción:** Detalle sucinto de la funcionalidad esperada.
-* **Rol Responsable:** Integrante del equipo encargado de la implementación técnica.
-* **Usuario Funcional:** Persona o entidad que interactúa directamente con la funcionalidad o recibe el valor de la misma.
