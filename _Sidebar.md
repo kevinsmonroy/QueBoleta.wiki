@@ -2,21 +2,21 @@
 
 ---
 
-## 📘 Análisis
+## Análisis
 * [Requerimientos](Requerimientos)
 * [Especificación de requisitos](Especificación-de-requisitos)
 * [Listado de Historias de Usuario](Listado-Historias-de-Usuario)
 
 ---
 
-## 🎨 Diseño
+## Diseño
 * [Diagrama de Clases](Diagrama-de-Clases)
 * [Prototipo](Prototipo)
 
 
 ---
 
-## 📚 Históricos
+## Históricos
 
 
 
