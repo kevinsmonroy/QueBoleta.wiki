@@ -22,11 +22,7 @@
 
 ### Casos de Uso (CU) – versión anterior
 * [Casos de Uso](Casos-de-Uso)
-* [CU01 - Gestionar Eventos](CU01)
-* [CU02 - Reservar Boletas](CU02)
-* [CU03 - Consultar Disponibilidad](CU03)
-* [CU04 - Procesar Pagos](CU04)
-* [CU05 - Reportes de Sistema](CU05)
+
 
 ---
 
