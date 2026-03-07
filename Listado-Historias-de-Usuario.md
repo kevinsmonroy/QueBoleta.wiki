@@ -1,21 +1,16 @@
-
 # Listado de Historias de Usuario (HU)
 
-A continuación se presenta el índice completo de las Historias de Usuario de la versión actual del sistema QueBoleta.
+A continuación se presenta la matriz consolidada de Historias de Usuario del sistema **QueBoleta**.
 
----
-
-## 📌 Historias de Usuario
-
-- [HU001 - Registrar Evento](HU001)
-- [HU002 - Configurar Zonas A-B-C](HU002)
-- HU003
-- [HU004 - Consultar Cartelera](HU004)
-- [HU005 - Realizar Reserva](HU005)
-- [HU006 - Validar Límite 10 Boletas](HU006)
-- [HU007 - Consultar por ID](HU007)
-- [HU008 - Pagar Reserva](HU008)
-- [HU009 - Persistencia .dat](HU009)
-- [HU010 - Registro Fecha/Hora](HU010)
-
----
+| Código | Nombre | PU | Prioridad | Responsable |
+|--------|---------|-----|-----------|-------------|
+| HU001 | Registrar Evento | PU1 | Alta | Equipo Desarrollo |
+| HU002 | Configurar Zonas A-B-C | PU1 | Alta | Equipo Desarrollo |
+| HU003 | Gestionar Aforo | PU2 | Media | Equipo Desarrollo |
+| HU004 | Consultar Cartelera | PU2 | Media | Equipo Desarrollo |
+| HU005 | Realizar Reserva | PU1 | Alta | Equipo Desarrollo |
+| HU006 | Validar Límite 10 Boletas | PU3 | Baja | Equipo Desarrollo |
+| HU007 | Consultar por ID | PU3 | Baja | Equipo Desarrollo |
+| HU008 | Pagar Reserva | PU1 | Alta | Equipo Desarrollo |
+| HU009 | Persistencia .dat | PU2 | Media | Equipo Desarrollo |
+| HU010 | Registro Fecha/Hora | PU3 | Baja | Equipo Desarrollo |
