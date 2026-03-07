@@ -4,15 +4,10 @@ Esta tabla consolida los requisitos del sistema, vinculando la funcionalidad con
 
 | Código | Descripción del Requerimiento | Rol Responsable | Usuario Funcional |
 | :--- | :--- | :--- | :--- |
-| **RF001** | El sistema debe permitir el registro de eventos con nombre único y localidades específicas. | Usuario | @VinniKam |
-| **RF002** | El sistema debe permitir la configuración de aforo para las zonas estándar A, B y C. | Usuario | @VinniKam |
-| **RF003** | El sistema debe mostrar una cartelera de eventos con disponibilidad de boletas en tiempo real. | Usuario | @VinniKam |
-| **RF004** | El sistema debe permitir realizar reservas vinculadas a una identificación de cliente. | Usuario | @VinniKam |
-| **RF005** | El sistema debe restringir las reservas a un máximo de 10 boletas por cliente. | Usuario | @VinniKam |
-| **RF006** | El sistema debe validar la disponibilidad de stock antes de confirmar cualquier reserva. | Usuario | @VinniKam |
-| **RF007** | El sistema debe permitir la consulta de reservas existentes mediante el ID del cliente. | Usuario | @VinniKam |
-| **RF008** | El sistema debe permitir el cambio de estado de una reserva de 'RESERVADA' a 'PAGADA'. | Usuario | @VinniKam |
-| **RF009** | El sistema debe persistir toda la información en archivos locales binarios (.dat). | Usuario | @VinniKam |
-| **RF010** | El sistema debe registrar automáticamente la fecha y hora de creación de cada reserva. | Usuario | @VinniKam |
+| **RQ-01** | Como usuario, deseo crear un evento registrando el nombre del evento, la fecha y hora, el lugar, el patrocinador, el número total de boletas y la cantidad de boletas disponibles por cada una de las tres zonas definidas por el sistema (Zona A con 200 boletas, Zona B con 100 boletas y Zona C con 50 boletas). El sistema debe permitir almacenar y gestionar correctamente esta información. | Usuario | @VinniKam |
+| **RQ-02** | Como usuario, deseo comprar boletas para un evento seleccionando el nombre del evento, la zona o localidad, el número de boletas y el método de pago (tarjeta de crédito, tarjeta débito o PSE). El sistema debe permitir la compra de boletas en diferentes zonas dentro de una misma transacción, con un máximo de 10 boletas por compra. Durante el registro, el sistema debe solicitar el nombre y la cédula. Las boletas deben permanecer reservadas por un período máximo de 24 horas y, en caso de no realizarse el pago dentro de este tiempo, deben cancelar la compra automáticamente mediante el uso de un archivo de propiedades. | Usuario | @VinniKam |
+| **RQ-03** | Como usuario, deseo reportar el pago de las boletas previamente reservadas ingresando mi número de identificación. El sistema debe validar la existencia de la reserva, permitir el registro del número de comprobante de pago y verificar que el valor pagado corresponda al valor total de las boletas reservadas. Una vez validado el pago, las boletas deben quedar registradas como pagadas y asociadas al comprador.| Usuario | @VinniKam |
+| **RQ-04** | Como usuario, deseo visualizar el listado de las compras de boletas que he realizado. El sistema debe mostrar el nombre del evento, el número de boletas compradas, las ubicaciones o zonas adquiridas, el valor total a pagar, el estado de la compra (reservada, pagada o cancelada por no pago) y la fecha del evento. La información debe presentarse ordenada por fecha, desde la más reciente hasta la más antigua. | Usuario | @VinniKam |
+| **RQ-05** | Como usuario, deseo visualizar la lista de eventos disponibles, donde el sistema muestre el nombre del evento, la fecha del evento y el número de boletas disponibles por cada zona o localidad, permitiendo desde este listado redirigir al proceso de reserva de boletas.| Usuario | @VinniKam |
 
 ---
