@@ -13,25 +13,6 @@
 * [Diagrama de Clases](Diagrama-de-Clases)
 * [Prototipo](Prototipo)
 
----
-
-## 🧪 Implementación
-* (Pendiente)
-
----
-
-## 🧩 Pruebas
-* (Pendiente)
-
----
-
-## 🚀 Despliegue
-* (Pendiente)
-
----
-
-## 🔧 Mantenimiento
-* (Pendiente)
 
 ---
 
