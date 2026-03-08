@@ -2,7 +2,7 @@
 
 Esta matriz relaciona las Historias de Usuario con su estimación en puntos (PU), prioridad de negocio y el responsable asignado, basándose en los requerimientos funcionales aprobados.
 
-| Código | Nombre | PU (Talla) | Prioridad | Responsable |
+| Código | Nombre | PU | Prioridad | Responsable |
 | :--- | :--- | :---: | :---: | :--- |
 | **HU001** | Registro Maestro de Eventos | S | Alta | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
 | **HU002** | Compra y Reserva de Boletas | M | Alta | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
