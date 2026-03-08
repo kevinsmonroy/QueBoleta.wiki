@@ -1,16 +1,18 @@
-# Listado de Historias de Usuario (HU)
+# 📋 Listado de Historias de Usuario (HU)
 
-A continuación se presenta la matriz consolidada de Historias de Usuario del sistema **QueBoleta**.
+Esta matriz relaciona las Historias de Usuario con su estimación en puntos (PU), prioridad de negocio y el responsable asignado, basándose en los requerimientos funcionales aprobados.
 
-| Código | Nombre | PU | Prioridad | Responsable |
-|--------|---------|-----|-----------|-------------|
-| HU001 | Registrar Evento | PU1 | Alta | [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy) |
-| HU002 | Configurar Zonas A-B-C | PU1 | Alta | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
-| HU003 | Gestionar Aforo | PU2 | Media |  [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy) |
-| HU004 | Consultar Cartelera | PU2 | Media | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
-| HU005 | Realizar Reserva | PU1 | Alta | [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy) |
-| HU006 | Validar Límite 10 Boletas | PU3 | Baja | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3)|
-| HU007 | Consultar por ID | PU3 | Baja | [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy)|
-| HU008 | Pagar Reserva | PU1 | Alta | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3)|
-| HU009 | Persistencia .dat | PU2 | Media | [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy)|
-| HU010 | Registro Fecha/Hora | PU3 | Baja | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3)|
+| Código | Nombre | PU (Talla) | Prioridad | Responsable |
+| :--- | :--- | :---: | :---: | :--- |
+| **HU001** | Registro Maestro de Eventos | S | Alta | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
+| **HU002** | Compra y Reserva de Boletas | M | Alta | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
+| **HU003** | Reporte y Validación de Pago | L | Alta | [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy) |
+| **HU004** | Consulta de Historial de Compras | M | Media | [Oscar David Ruiz Castellanos](https://github.com/RuizC0D3) |
+| **HU005** | Cartelera de Eventos y Disponibilidad | S | Media | [Kevin Santiago Monroy Ortiz](https://github.com/kevinsmonroy) |
+
+---
+
+### 💡 Notas de la Matriz:
+* **Trazabilidad:** Cada HU responde directamente a los requerimientos **RQ-01** al **RQ-05**.
+* **PU (Puntos de Usuario):** Estimados según la complejidad de la lógica de negocio (S: Pequeña, M: Mediana, L: Grande).
+* **Prioridad:** Definida según el valor de cara al usuario final y el flujo básico del sistema.
