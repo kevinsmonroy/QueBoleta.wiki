@@ -4,11 +4,14 @@ Esta matriz relaciona las Historias de Usuario con su estimación en puntos (PU)
 
 | Código | Nombre | PU | Prioridad | Responsable |
 | :--- | :--- | :---: | :---: | :--- |
-| **[HU001](HU001)** | Registro Maestro de Eventos | S | Alta | [RuizC0D3](https://github.com/RuizC0D3) |
-| **[HU002](HU002)** | Compra y Reserva de Boletas | M | Alta | [RuizC0D3](https://github.com/RuizC0D3) |
-| **[HU003](HU003)** | Reporte y Validación de Pago | L | Alta | [Kevinsmonroy](https://github.com/kevinsmonroy) |
-| **[HU004](HU004)** | Consulta de Historial de Compras | M | Media | [RuizC0D3](https://github.com/RuizC0D3) |
-| **[HU005](HU005)** | Cartelera de Eventos y Disponibilidad | S | Media | [Kevinsmonroy](https://github.com/kevinsmonroy) |
+| **[HU001](HU001)** | Alta de Eventos y Patrocinadores | S | Alta | [RuizC0D3](https://github.com/RuizC0D3) |
+| **[HU002](HU002)** | Configuración de Aforo Estandarizado | XS | Alta | [RuizC0D3](https://github.com/RuizC0D3) |
+| **[HU003](HU003)** | Reserva de Boletas por Localidad | M | Alta | [Kevinsmonroy](https://github.com/kevinsmonroy) |
+| **[HU004](HU004)** | Validación de Límite y Datos de Comprador | S | Alta | [RuizC0D3](https://github.com/RuizC0D3) |
+| **[HU005](HU005)** | Sistema de Expiración Automática (24h) | M | Media | [Kevinsmonroy](https://github.com/kevinsmonroy) |
+| **[HU006](HU006)** | Reporte y Conciliación de Pagos | L | Alta | [Kevinsmonroy](https://github.com/kevinsmonroy) |
+| **[HU007](HU007)** | Historial de Compras Cronológico | M | Media | [RuizC0D3](https://github.com/RuizC0D3) |
+| **[HU008](HU008)** | Cartelera de Disponibilidad en Tiempo Real | S | Media | [Kevinsmonroy](https://github.com/kevinsmonroy) |
 
 ---
 
