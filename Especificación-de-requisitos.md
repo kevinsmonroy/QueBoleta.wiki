@@ -46,4 +46,4 @@ El sistema aplica precios fijos según la zona seleccionada:
 ---
 
 ## 5. Trazabilidad con Historias de Usuario (HU)
-Para ver el detalle de implementación de estos requisitos, consulte el [Índice de Historias de Usuario](ListadoHistoriasdeUsuario). Cada HU incluye los **Criterios de Validación (QA)** necesarios para probar las reglas de negocio aquí descritas.
+Para ver el detalle de implementación de estos requisitos, consulte el [Listado Historias de Usuario](Listado-Historias-de-Usuario). Cada HU incluye los **Criterios de Validación (QA)** necesarios para probar las reglas de negocio aquí descritas.
