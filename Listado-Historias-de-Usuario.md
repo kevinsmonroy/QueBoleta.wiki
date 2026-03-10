@@ -1,4 +1,4 @@
-# 📋 Listado de Historias de Usuario (HU)
+# Listado de Historias de Usuario (HU)
 
 Esta matriz relaciona las Historias de Usuario con su estimación en puntos (PU), prioridad de negocio y el responsable asignado, basándose en los requerimientos funcionales aprobados.
 
